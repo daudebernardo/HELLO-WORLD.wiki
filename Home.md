@@ -1,0 +1,2 @@
+Welcome to the HELLO-WORLD wiki!
+First page will be representing the whole project's outline to the end. A breakdown of certain branches is required to highlight interactive aspect of the the processes within the project.
